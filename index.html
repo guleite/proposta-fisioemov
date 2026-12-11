@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FisioeMov · Clínica de Fisioterapia do Movimento · Brasília</title>
+<meta name="description" content="FisioeMov: fisioterapia, Pilates, RPG, acupuntura e equipe multidisciplinar em Brasília desde 2011. 5 unidades, incluindo FisioeMov Kids.">
+<meta name="theme-color" content="#14241A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="nav" id="nav">
+  <a href="#inicio" class="brand" aria-label="FisioeMov, início">
+    <span class="brand__fisio">Fisio</span><span class="brand__e">e</span><span class="brand__mov">M<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.6 4.5c2.2 0 3.9 1.3 5.4 3.2 1.5-1.9 3.2-3.2 5.4-3.2 3.6 0 5.7 3.9 4.2 7.3C19.5 16.4 12 21 12 21z"/></svg>v</span>
+  </a>
+  <nav class="nav__links" aria-label="Seções">
+    <a href="#mapa">Mapa do corpo</a>
+    <a href="#jornada">Jornada</a>
+    <a href="#kids">Kids</a>
+    <a href="#equipe">Equipe</a>
+    <a href="#unidades">Unidades</a>
+  </nav>
+  <button class="btn btn--berry nav__cta js-open-form" type="button">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.7-1.2-4.4-3.9-4.6-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg>
+    <span>Agendar</span>
+  </button>
+  <button class="nav__burger" type="button" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <a href="#mapa">Mapa do corpo</a>
+  <a href="#jornada">Jornada</a>
+  <a href="#metodo">Método</a>
+  <a href="#kids">FisioeMov Kids</a>
+  <a href="#equipe">Equipe</a>
+  <a href="#unidades">Unidades</a>
+  <a href="#duvidas">Dúvidas</a>
+  <button class="btn btn--berry js-open-form" type="button">Agendar avaliação</button>
+</div>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio">
+  <svg class="hero__trail" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+    <path id="heroTrail" d="M-40 720 C 180 720, 220 520, 420 520 S 640 760, 820 640 S 1000 260, 1180 300 S 1400 520, 1500 380" />
+  </svg>
+  <div class="hero__inner">
+    <div class="hero__copy">
+      <p class="eyebrow"><span class="dot"></span> Brasília · desde 2011 · 5 unidades</p>
+      <h1 class="hero__title">
+        <span class="line"><span>O corpo foi</span></span>
+        <span class="line"><span>feito para</span></span>
+        <span class="line line--rotator"><span class="rotator" aria-live="polite"><em class="is-on">se mover.</em><em>correr.</em><em>abraçar.</em><em>brincar.</em><em>recomeçar.</em></span></span>
+      </h1>
+      <p class="hero__lead">Fisioterapia, Pilates, RPG, acupuntura e uma equipe multidisciplinar que cuida de você do primeiro passo ao passo de volta. Atendimento personalizado, caloroso e humano.</p>
+      <div class="hero__actions">
+        <button class="btn btn--berry btn--lg js-open-form" type="button">Quero minha avaliação
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+        <a href="#mapa" class="btn btn--ghost btn--lg">Onde você sente?</a>
+      </div>
+    </div>
+    <div class="hero__visual" aria-hidden="true">
+      <div class="orb orb--main"><img src="https://images.unsplash.com/photo-1706353399656-210cca727a33?w=1100&q=80&auto=format&fit=crop" alt=""></div>
+      <div class="orb orb--a"><img src="https://images.unsplash.com/photo-1747239069226-55382c570116?w=600&q=80&auto=format&fit=crop" alt=""></div>
+      <div class="orb orb--b"><img src="https://images.unsplash.com/photo-1765896387387-0538bc9f997e?w=600&q=80&auto=format&fit=crop" alt=""></div>
+      <div class="hero__badge">
+        <svg viewBox="0 0 120 120"><defs><path id="circ" d="M60 60 m-46 0 a46 46 0 1 1 92 0 a46 46 0 1 1 -92 0"/></defs><text><textPath href="#circ">reabilitação · prevenção · </textPath></text></svg>
+        <strong>15<small>anos</small></strong>
+      </div>
+    </div>
+  </div>
+  <div class="hero__stats">
+    <div><strong data-count="15">0</strong><span>anos cuidando de Brasília</span></div>
+    <div><strong data-count="5">0</strong><span>unidades, 4 delas Kids</span></div>
+    <div><strong data-count="8">0</strong><span>áreas da fisioterapia</span></div>
+    <div><strong data-count="10" data-plus>0</strong><span>especialidades integradas</span></div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-label="Especialidades">
+  <div class="marquee__track">
+    <span>Ortopédica</span><i></i><span>Pilates</span><i></i><span>RPG</span><i></i><span>Neurológica</span><i></i><span>Acupuntura</span><i></i><span>Vestibular</span><i></i><span>DTM</span><i></i><span>Pélvica</span><i></i><span>Respiratória</span><i></i><span>Cardiovascular</span><i></i><span>Geriátrica</span><i></i><span>Drenagem pós-cirúrgica</span><i></i><span>Estimulação precoce</span><i></i>
+    <span>Ortopédica</span><i></i><span>Pilates</span><i></i><span>RPG</span><i></i><span>Neurológica</span><i></i><span>Acupuntura</span><i></i><span>Vestibular</span><i></i><span>DTM</span><i></i><span>Pélvica</span><i></i><span>Respiratória</span><i></i><span>Cardiovascular</span><i></i><span>Geriátrica</span><i></i><span>Drenagem pós-cirúrgica</span><i></i><span>Estimulação precoce</span><i></i>
+  </div>
+</div>
+
+<!-- ============ BODY MAP ============ -->
+<section class="bodymap" id="mapa">
+  <div class="section-head" data-reveal>
+    <p class="eyebrow eyebrow--dark"><span class="dot"></span> Mapa do corpo</p>
+    <h2>Toque onde <em>incomoda.</em><br>A gente mostra o caminho.</h2>
+    <p>Cada ponto leva à especialidade que cuida daquela região. É um ponto de partida: quem define o tratamento é a avaliação com nossos fisioterapeutas.</p>
+  </div>
+
+  <div class="bodymap__grid">
+    <div class="figure" data-reveal>
+      <svg class="figure__svg" viewBox="0 0 240 520" aria-hidden="true">
+        <g class="figure__body">
+          <circle cx="120" cy="58" r="34"/>
+          <path d="M120 92 v26"/>
+          <path d="M120 118 C 84 118, 70 126, 66 150 L 58 250"/>
+          <path d="M120 118 C 156 118, 170 126, 174 150 L 182 250"/>
+          <path d="M58 250 L 52 312"/>
+          <path d="M182 250 L 188 312"/>
+          <path d="M120 118 L 120 268"/>
+          <path d="M84 132 C 84 200, 92 240, 94 268 C 110 276, 130 276, 146 268 C 148 240, 156 200, 156 132"/>
+          <path d="M100 270 L 96 390 L 92 490"/>
+          <path d="M140 270 L 144 390 L 148 490"/>
+          <path d="M92 490 h -18"/>
+          <path d="M148 490 h 18"/>
+        </g>
+        <g class="figure__glow"><circle id="figGlow" cx="120" cy="58" r="40"/></g>
+      </svg>
+      <button class="spot" style="--x:50%;--y:11%" data-zone="cabeca"><span class="sr">Cabeça e equilíbrio</span></button>
+      <button class="spot" style="--x:58%;--y:15.5%" data-zone="mandibula"><span class="sr">Mandíbula</span></button>
+      <button class="spot" style="--x:29%;--y:26%" data-zone="ombro"><span class="sr">Ombros e pescoço</span></button>
+      <button class="spot" style="--x:59%;--y:31%" data-zone="torax"><span class="sr">Respiração e coração</span></button>
+      <button class="spot" style="--x:50%;--y:41%" data-zone="coluna"><span class="sr">Coluna e postura</span></button>
+      <button class="spot" style="--x:22%;--y:60%" data-zone="maos"><span class="sr">Mãos e coordenação</span></button>
+      <button class="spot" style="--x:50%;--y:51%" data-zone="pelve"><span class="sr">Pelve</span></button>
+      <button class="spot" style="--x:40%;--y:75%" data-zone="joelho"><span class="sr">Joelhos e pernas</span></button>
+      <button class="spot spot--whole" style="--x:76%;--y:86%" data-zone="corpo"><span class="sr">Corpo todo</span></button>
+    </div>
+
+    <article class="zone-card" id="zoneCard" aria-live="polite">
+      <div class="zone-card__media"><img id="zoneImg" src="https://images.unsplash.com/photo-1757066033634-bbbf874ce525?w=900&q=80&auto=format&fit=crop" alt="Fisioterapeuta avaliando a região cervical de uma paciente"></div>
+      <div class="zone-card__body">
+        <p class="zone-card__tag" id="zoneTag">Cabeça e equilíbrio</p>
+        <h3 id="zoneTitle">Fisioterapia Vestibular</h3>
+        <p id="zoneText">Tontura, vertigem e desequilíbrio têm tratamento. Exercícios específicos reeducam o sistema vestibular para você voltar a andar com segurança.</p>
+        <ul class="zone-card__list" id="zoneList"><li>Vertigem e labirintite</li><li>Desequilíbrio e quedas</li><li>Enjoo ao movimento</li></ul>
+        <button class="btn btn--ink js-open-form" id="zoneCta" type="button" data-zone-cta="cabeca">Agendar avaliação para esta região</button>
+      </div>
+    </article>
+  </div>
+  <div class="zone-chips" role="tablist" aria-label="Regiões do corpo">
+    <button data-zone="cabeca" class="is-active">Cabeça</button>
+    <button data-zone="mandibula">Mandíbula</button>
+    <button data-zone="ombro">Ombros</button>
+    <button data-zone="torax">Tórax</button>
+    <button data-zone="coluna">Coluna</button>
+    <button data-zone="pelve">Pelve</button>
+    <button data-zone="maos">Mãos</button>
+    <button data-zone="joelho">Joelhos</button>
+    <button data-zone="corpo">Corpo todo</button>
+  </div>
+</section>
+
+<!-- ============ PAIN → MOVEMENT LINE ============ -->
+<section class="wave" id="metodo">
+  <div class="wave__sticky">
+    <div class="wave__head">
+      <p class="eyebrow"><span class="dot"></span> O método</p>
+      <h2>Da dor <em>ao movimento.</em></h2>
+      <p class="wave__hint">Role a página e veja a linha se acalmar.</p>
+    </div>
+    <svg class="wave__svg" viewBox="0 0 1200 240" preserveAspectRatio="none" aria-hidden="true">
+      <path class="wave__base" d="M0 120 H1200"/>
+      <path class="wave__line" id="waveLine" d="M0 120 H1200"/>
+      <circle class="wave__dot" id="waveDot" cx="0" cy="120" r="9"/>
+    </svg>
+    <ol class="wave__steps">
+      <li data-step="0"><span>01</span><h3>Escuta e avaliação</h3><p>Entendemos sua história, sua rotina e o que você quer voltar a fazer. Testes físicos e funcionais mostram de onde vem o problema.</p></li>
+      <li data-step="1"><span>02</span><h3>Plano sob medida</h3><p>Objetivos claros e técnicas escolhidas para o seu corpo, combinando especialidades quando faz sentido.</p></li>
+      <li data-step="2"><span>03</span><h3>Movimento guiado</h3><p>Sessões com acompanhamento próximo, ajustes semana a semana e exercícios que você entende e leva para casa.</p></li>
+      <li data-step="3"><span>04</span><h3>Autonomia</h3><p>Alta com prevenção: você sai sabendo cuidar do próprio corpo, e com as portas abertas para voltar quando precisar.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ JOURNEY (HORIZONTAL) ============ -->
+<section class="journey" id="jornada">
+  <div class="journey__pin">
+    <div class="journey__intro">
+      <p class="eyebrow eyebrow--dark"><span class="dot"></span> Uma clínica para a vida toda</p>
+      <h2>Cuidamos de cada <em>fase</em> do movimento.</h2>
+      <p>Do bebê que está aprendendo a engatinhar ao avô que quer caminhar no parque com os netos.</p>
+      <div class="journey__progress"><span id="journeyBar"></span></div>
+    </div>
+    <div class="journey__track" id="journeyTrack">
+      <article class="stage">
+        <div class="stage__img stage__img--blob"><img loading="lazy" src="assets/img/kids-4.jpg" alt="Criança em atividade de integração sensorial com terapeuta"></div>
+        <span class="stage__age">0 a 6 anos</span>
+        <h3>Primeiros movimentos</h3>
+        <p>Estimulação precoce, fisioterapia neuropediátrica e integração sensorial para o desenvolvimento acontecer no tempo certo.</p>
+      </article>
+      <article class="stage">
+        <div class="stage__img stage__img--circle"><img loading="lazy" src="assets/img/kids-5.jpg" alt="Criança tocando xilofone em sessão de musicoterapia"></div>
+        <span class="stage__age">Infância e adolescência</span>
+        <h3>Crescer com apoio</h3>
+        <p>Fonoaudiologia, psicologia, terapia ocupacional e nutrição materno-infantil trabalhando juntas na FisioeMov Kids.</p>
+      </article>
+      <article class="stage">
+        <div class="stage__img stage__img--slant"><img loading="lazy" src="https://images.unsplash.com/photo-1766970096320-c62c49517226?w=900&q=80&auto=format&fit=crop" alt="Pessoa correndo ao ar livre"></div>
+        <span class="stage__age">Vida adulta</span>
+        <h3>Performance e alívio</h3>
+        <p>Ortopédica, RPG, Pilates e acupuntura para dores, lesões e para quem não quer parar.</p>
+      </article>
+      <article class="stage">
+        <div class="stage__img stage__img--blob2"><img loading="lazy" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=900&q=80&auto=format&fit=crop" alt="Sessão de terapia manual"></div>
+        <span class="stage__age">Momentos de virada</span>
+        <h3>Recuperar e reconstruir</h3>
+        <p>Drenagem linfática pós-cirúrgica, fisioterapia pélvica, cardiovascular e respiratória quando o corpo pede cuidado extra.</p>
+      </article>
+      <article class="stage">
+        <div class="stage__img stage__img--circle"><img loading="lazy" src="https://images.unsplash.com/photo-1559234938-b60fff04894d?w=900&q=80&auto=format&fit=crop" alt="Casal de idosos caminhando de mãos dadas em um jardim"></div>
+        <span class="stage__age">Maturidade</span>
+        <h3>Independência</h3>
+        <p>Fisioterapia geriátrica e neurológica para equilíbrio, força e autonomia no dia a dia.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KIDS ============ -->
+<section class="kids" id="kids">
+  <div class="kids__confetti" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="section-head section-head--light" data-reveal>
+    <p class="eyebrow"><span class="dot dot--sun"></span> FisioeMov Kids · 4 unidades</p>
+    <h2>Desenvolvimento infantil<br>levado <em>a sério</em>, com leveza.</h2>
+    <p>Unidades exclusivas para crianças na Asa Norte, Asa Sul, Taguatinga e Águas Claras, com abordagens reconhecidas para o neurodesenvolvimento.</p>
+  </div>
+  <div class="kids__deck" id="kidsDeck">
+    <article class="kcard" style="--c:#F2B544"><img loading="lazy" src="assets/img/kids-2.jpg" alt="Terapeuta e criança em atividade estruturada"><div><span>Protocolo</span><h3>A.B.A</h3><p>Análise Comportamental Aplicada para ampliar comunicação, autonomia e habilidades sociais.</p></div></article>
+    <article class="kcard" style="--c:#8FBC4B"><img loading="lazy" src="assets/img/kids-1.jpg" alt="Criança brincando com terapeuta"><div><span>Modelo</span><h3>Método Denver</h3><p>Intervenção precoce pelo brincar, no ritmo e nos interesses da criança.</p></div></article>
+    <article class="kcard" style="--c:#C2305A"><img loading="lazy" src="assets/img/kids-3.jpg" alt="Cartões de comunicação por figuras"><div><span>Comunicação</span><h3>Método PECS</h3><p>Comunicação por troca de figuras para quem ainda não fala ou fala pouco.</p></div></article>
+    <article class="kcard" style="--c:#5FA8A0"><img loading="lazy" src="assets/img/kids-4.jpg" alt="Criança em sala de integração sensorial"><div><span>Sensorial</span><h3>Integração Sensorial</h3><p>Organiza as respostas do corpo aos estímulos para aprender e brincar melhor.</p></div></article>
+    <article class="kcard" style="--c:#9C7BD1"><img loading="lazy" src="assets/img/kids-5.jpg" alt="Criança tocando xilofone"><div><span>Expressão</span><h3>Musicoterapia</h3><p>A música como ponte para atenção, interação e regulação emocional.</p></div></article>
+    <article class="kcard" style="--c:#E07A3F"><img loading="lazy" src="assets/img/kids-6.jpg" alt="Criança montada a cavalo com terapeuta"><div><span>Ao ar livre</span><h3>Equoterapia</h3><p>O movimento do cavalo trabalhando postura, equilíbrio e confiança.</p></div></article>
+  </div>
+  <div class="kids__oficinas" data-reveal>
+    <p>Também temos <strong>oficinas terapêuticas</strong>:</p>
+    <ul><li>Linguagem</li><li>Seletividade alimentar</li><li>Habilidades sociais</li></ul>
+  </div>
+  <div class="kids__cta">
+    <button class="btn btn--sun btn--lg js-open-form" data-preset-who="filho" type="button">Agendar para meu filho(a)</button>
+  </div>
+</section>
+
+<!-- ============ TEAM ORBIT ============ -->
+<section class="orbit" id="equipe">
+  <div class="orbit__copy" data-reveal>
+    <p class="eyebrow eyebrow--dark"><span class="dot"></span> Equipe multidisciplinar</p>
+    <h2>Você no centro.<br><em>Uma equipe inteira</em> ao redor.</h2>
+    <p>Fisioterapeutas, fonoaudiólogos, psicólogos, nutricionistas e terapeutas ocupacionais conversam entre si sobre o seu caso. O tratamento fica mais completo e você não precisa repetir sua história em cinco lugares diferentes.</p>
+    <ul class="orbit__values">
+      <li><strong>Ética</strong></li><li><strong>Acolhimento</strong></li><li><strong>Qualidade no atendimento</strong></li><li><strong>Excelência profissional</strong></li>
+    </ul>
+  </div>
+  <div class="orbit__stage" aria-hidden="true">
+    <div class="ring ring--1"><span class="planet" style="--a:0deg">Fisioterapia</span><span class="planet" style="--a:120deg">Pilates</span><span class="planet" style="--a:240deg">RPG</span></div>
+    <div class="ring ring--2"><span class="planet" style="--a:30deg">Fonoaudiologia</span><span class="planet" style="--a:102deg">Psicologia</span><span class="planet" style="--a:174deg">Nutrição</span><span class="planet" style="--a:246deg">Terapia Ocupacional</span><span class="planet" style="--a:318deg">Acupuntura</span></div>
+    <div class="orbit__core"><img loading="lazy" src="https://images.unsplash.com/photo-1739932905525-e2cb4ff57b73?w=700&q=80&auto=format&fit=crop" alt=""><span>você</span></div>
+  </div>
+</section>
+
+<!-- ============ UNITS MAP ============ -->
+<section class="units" id="unidades">
+  <div class="section-head" data-reveal>
+    <p class="eyebrow eyebrow--dark"><span class="dot"></span> 5 unidades no DF</p>
+    <h2>Perto de casa, <em>perto do trabalho.</em></h2>
+  </div>
+  <div class="units__grid">
+    <div class="map" data-reveal>
+      <svg viewBox="0 0 600 460" aria-hidden="true">
+        <path class="map__lake" d="M430 70 C 520 90, 560 170, 540 240 C 525 300, 560 350, 520 400 C 490 430, 450 400, 455 360 C 460 320, 470 280, 440 250 C 420 230, 400 200, 410 160 C 418 120, 395 80, 430 70z"/>
+        <path class="map__wing" d="M330 70 C 300 160, 300 300, 340 400"/>
+        <path class="map__axis" d="M190 240 L 420 222"/>
+        <path class="map__road" d="M190 240 C 140 250, 110 270, 70 300"/>
+        <text x="352" y="62" class="map__label">Plano Piloto</text>
+        <text x="455" y="160" class="map__label map__label--lake">Lago Paranoá</text>
+        <text x="36" y="350" class="map__label">Taguatinga</text>
+        <text x="120" y="390" class="map__label">Águas Claras</text>
+        <g class="pin" data-unit="0" transform="translate(328 170)"><circle r="22" class="pin__pulse"/><circle r="9"/></g>
+        <g class="pin" data-unit="1" transform="translate(312 120)"><circle r="22" class="pin__pulse"/><circle r="9"/></g>
+        <g class="pin" data-unit="2" transform="translate(326 360)"><circle r="22" class="pin__pulse"/><circle r="9"/></g>
+        <g class="pin" data-unit="3" transform="translate(74 318)"><circle r="22" class="pin__pulse"/><circle r="9"/></g>
+        <g class="pin" data-unit="4" transform="translate(150 360)"><circle r="22" class="pin__pulse"/><circle r="9"/></g>
+      </svg>
+    </div>
+    <ul class="unit-list" id="unitList">
+      <li class="unit is-active" data-unit="0">
+        <button type="button" class="unit__head"><span class="unit__num">01</span><span class="unit__name">Asa Norte <small>SRTVN · Fisioterapia &amp; especialidades</small></span></button>
+        <div class="unit__body"><p>Centro Empresarial Norte · SRTVN 701, Conj. C, Térreo, Loja 130</p><p>Seg a sex 07h às 20h · Sáb 08h às 13h</p>
+          <div class="unit__actions"><a class="btn btn--ink btn--sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Centro+Empresarial+Norte+SRTVN+701+Brasilia">Como chegar</a><button class="btn btn--line btn--sm js-open-form" data-preset-unit="Asa Norte (SRTVN)" type="button">Agendar aqui</button></div></div>
+      </li>
+      <li class="unit" data-unit="1">
+        <button type="button" class="unit__head"><span class="unit__num">02</span><span class="unit__name">Kids Asa Norte <small>Ed. Jaime Leal</small></span></button>
+        <div class="unit__body"><p>Ed. Jaime Leal · STN, Bloco N, Sala 122</p><p>Seg a sex 08h às 18h · Sáb 09h às 12h</p>
+          <div class="unit__actions"><a class="btn btn--ink btn--sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Ed.+Jaime+Leal+STN+Bloco+N+Brasilia">Como chegar</a><button class="btn btn--line btn--sm js-open-form" data-preset-unit="Kids Asa Norte" data-preset-who="filho" type="button">Agendar aqui</button></div></div>
+      </li>
+      <li class="unit" data-unit="2">
+        <button type="button" class="unit__head"><span class="unit__num">03</span><span class="unit__name">Kids Asa Sul <small>Centro Clínico Advance</small></span></button>
+        <div class="unit__body"><p>Centro Clínico Advance · SGAS 915, Sala 230</p><p>Seg a sex 07h30 às 20h15</p>
+          <div class="unit__actions"><a class="btn btn--ink btn--sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Centro+Clinico+Advance+SGAS+915+Brasilia">Como chegar</a><button class="btn btn--line btn--sm js-open-form" data-preset-unit="Kids Asa Sul" data-preset-who="filho" type="button">Agendar aqui</button></div></div>
+      </li>
+      <li class="unit" data-unit="3">
+        <button type="button" class="unit__head"><span class="unit__num">04</span><span class="unit__name">Kids Taguatinga <small>Ed. Led Office</small></span></button>
+        <div class="unit__body"><p>Ed. Led Office · QS 1, Lote 36, Sala 1412</p><p>Seg a sex 07h30 às 20h15 · Sáb 08h às 12h</p>
+          <div class="unit__actions"><a class="btn btn--ink btn--sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Ed.+Led+Office+QS+1+Lote+36+Taguatinga">Como chegar</a><button class="btn btn--line btn--sm js-open-form" data-preset-unit="Kids Taguatinga" data-preset-who="filho" type="button">Agendar aqui</button></div></div>
+      </li>
+      <li class="unit" data-unit="4">
+        <button type="button" class="unit__head"><span class="unit__num">05</span><span class="unit__name">Kids Águas Claras <small>Ed. Corporate</small></span></button>
+        <div class="unit__body"><p>Ed. Corporate · Rua 12 Norte, Lote 2, Sala 901</p><p>Seg a sex 07h30 às 20h15 · Sáb 08h às 12h</p>
+          <div class="unit__actions"><a class="btn btn--ink btn--sm" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Ed.+Corporate+Rua+12+Norte+Lote+2+Aguas+Claras">Como chegar</a><button class="btn btn--line btn--sm js-open-form" data-preset-unit="Kids Águas Claras" data-preset-who="filho" type="button">Agendar aqui</button></div></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ MANIFESTO ============ -->
+<section class="manifesto" id="essencia">
+  <div class="manifesto__img"><img loading="lazy" src="https://images.unsplash.com/photo-1783841193384-4269c68aa050?w=1600&q=80&auto=format&fit=crop" alt="Estúdio de Pilates amplo e iluminado"></div>
+  <p class="manifesto__text" id="manifesto">Na FisioeMov, saúde vai além do cuidado físico. Ela envolve acolhimento, respeito e profissionalismo. Nossa missão é prestar uma assistência humanista e de excelência, para que cada paciente volte a fazer o que ama.</p>
+  <div class="plans" data-reveal>
+    <p>Atendemos planos de saúde</p>
+    <ul><li>Amil</li><li>Bradesco Saúde</li><li>Caixa</li><li>NotreDame</li><li>SulAmérica</li></ul>
+    <small>Cobertura varia por especialidade e unidade. Confirme pelo WhatsApp.</small>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq" id="duvidas">
+  <div class="section-head" data-reveal>
+    <p class="eyebrow eyebrow--dark"><span class="dot"></span> Dúvidas frequentes</p>
+    <h2>Antes da <em>primeira sessão.</em></h2>
+  </div>
+  <div class="faq__list">
+    <details><summary>Preciso de pedido médico para começar?</summary><p>Para atendimento particular, você pode agendar direto a avaliação. Pelo convênio, alguns planos exigem pedido médico. Nossa equipe confirma o que o seu plano pede pelo WhatsApp.</p></details>
+    <details><summary>Quanto tempo dura cada sessão?</summary><p>Depende da especialidade e do plano de tratamento definido na avaliação. Você recebe essa informação antes de começar.</p></details>
+    <details><summary>Qual unidade atende adultos e qual atende crianças?</summary><p>A unidade Asa Norte (SRTVN) concentra a fisioterapia e as especialidades. As unidades Kids (Asa Norte, Asa Sul, Taguatinga e Águas Claras) são dedicadas ao desenvolvimento infantil.</p></details>
+    <details><summary>O que levar na primeira consulta?</summary><p>Documento, carteirinha do plano (se for usar), exames e laudos que você já tiver e uma roupa confortável que permita movimento.</p></details>
+    <details><summary>Vocês atendem aos sábados?</summary><p>Sim. A maioria das unidades funciona aos sábados pela manhã. Veja os horários de cada uma na seção Unidades.</p></details>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final" id="contato">
+  <div class="final__bg"><img loading="lazy" src="https://images.unsplash.com/photo-1567013514336-6de53c9e7e63?w=1800&q=80&auto=format&fit=crop" alt=""></div>
+  <div class="final__content" data-reveal>
+    <h2>Qual movimento você<br>quer <em>de volta?</em></h2>
+    <p>Responda algumas perguntas rápidas e fale com a nossa equipe já com tudo encaminhado.</p>
+    <button class="btn btn--berry btn--lg js-open-form" type="button">Começar agora</button>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer__top">
+    <div>
+      <a href="#inicio" class="brand brand--light"><span class="brand__fisio">Fisio</span><span class="brand__e">e</span><span class="brand__mov">Mov</span></a>
+      <p>Clínica de Fisioterapia do Movimento. Reabilitação e prevenção em Brasília desde 2011.</p>
+    </div>
+    <div>
+      <h4>Contato</h4>
+      <a href="tel:+556132464700">(61) 3246-4700</a>
+      <a href="https://wa.me/556198782133" target="_blank" rel="noopener">WhatsApp (61) 9878-2133</a>
+      <a href="mailto:agendamento@fisioemov.com.br">agendamento@fisioemov.com.br</a>
+    </div>
+    <div>
+      <h4>Siga</h4>
+      <a href="https://www.instagram.com/fisioemovfisioterapia/" target="_blank" rel="noopener">@fisioemovfisioterapia</a>
+    </div>
+  </div>
+  <p class="footer__note">Proposta de layout desenvolvida por Concept Agência · 2026</p>
+</footer>
+
+<!-- Floating WhatsApp -->
+<button class="fab js-open-form" type="button" aria-label="Chamar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.7-1.2-4.4-3.9-4.6-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.5 1.9 1 .9 1.9 1.2 2.2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg>
+  <span class="fab__label">Fale com a gente</span>
+</button>
+
+<!-- ============ FORM MODAL ============ -->
+<div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="qTitle">
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__panel">
+    <button class="modal__close" type="button" data-close aria-label="Fechar">
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+
+    <aside class="ticket" aria-label="Resumo">
+      <p class="ticket__brand">Fisio<span>e</span>Mov</p>
+      <p class="ticket__kicker">Ficha de movimento</p>
+      <dl id="ticketList">
+        <div data-k="quem"><dt>Para</dt><dd>—</dd></div>
+        <div data-k="foco"><dt>Foco</dt><dd>—</dd></div>
+        <div data-k="detalhe"><dt>Detalhe</dt><dd>—</dd></div>
+        <div data-k="unidade"><dt>Unidade</dt><dd>—</dd></div>
+        <div data-k="atendimento"><dt>Atendimento</dt><dd>—</dd></div>
+        <div data-k="periodo"><dt>Período</dt><dd>—</dd></div>
+      </dl>
+      <svg class="ticket__sig" viewBox="0 0 200 60" aria-hidden="true"><path id="sigPath" d="M5 40 C 30 10, 45 55, 70 30 S 110 10, 120 35 S 160 50, 195 20"/></svg>
+    </aside>
+
+    <div class="quiz">
+      <div class="quiz__progress" aria-hidden="true">
+        <svg viewBox="0 0 600 40" preserveAspectRatio="none"><path class="qp__base" d="M10 20 C 110 0, 190 40, 300 20 S 490 0, 590 20"/><path class="qp__fill" id="qpFill" d="M10 20 C 110 0, 190 40, 300 20 S 490 0, 590 20"/></svg>
+        <span class="quiz__count" id="qCount">1 / 6</span>
+      </div>
+
+      <form id="quizForm" novalidate>
+        <div class="quiz__stage" id="qStage"></div>
+        <div class="quiz__nav">
+          <button type="button" class="btn btn--line" id="qBack">Voltar</button>
+          <button type="submit" class="btn btn--berry" id="qNext">Continuar</button>
+        </div>
+      </form>
+
+      <div class="done" id="qDone" hidden>
+        <svg class="done__check" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><path d="M36 62 l16 16 l32 -34"/></svg>
+        <h3>Pronto, <span id="doneName"></span>!</h3>
+        <p>Sua ficha foi enviada para o WhatsApp da FisioeMov. Se a conversa não abriu, toque no botão abaixo.</p>
+        <div class="done__actions">
+          <a class="btn btn--whats btn--lg" id="doneWhats" href="#" target="_blank" rel="noopener">Ir para o WhatsApp</a>
+          <button class="btn btn--line btn--lg" id="doneRedo" type="button">Refazer formulário</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
